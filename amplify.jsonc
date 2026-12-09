@@ -1,0 +1,12 @@
+{
+  "name": "wal-portfolio",
+  "deploy": {
+    "install": "echo 'static site - no dependencies'",
+    "build": "mkdir -p dist && cp -r index.html css js assets dist/",
+    "output_directory": "dist"
+  },
+  "env": {
+    "production": {},
+    "preview": {}
+  }
+}
